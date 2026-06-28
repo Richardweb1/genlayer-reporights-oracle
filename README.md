@@ -13,7 +13,7 @@ same public text and independently repeat the AI judgment before state changes.
 - Deployment transaction: [`0xe82059229355617f15f1734b786333ffab7f7cca5f9ea9d08a769be0f8ca806d`](https://explorer-bradbury.genlayer.com/tx/0xe82059229355617f15f1734b786333ffab7f7cca5f9ea9d08a769be0f8ca806d) (`FINALIZED`, `AGREE`, `FINISHED_WITH_RETURN`)
 - Successful CONTRACT_CALL: [`0xbe049b7c51f11de3c43bd85b368a577b66d2ab95d0d8aa3dedc10584d3317f4e`](https://explorer-bradbury.genlayer.com/tx/0xbe049b7c51f11de3c43bd85b368a577b66d2ab95d0d8aa3dedc10584d3317f4e) (`FINALIZED`, `AGREE`, `FINISHED_WITH_RETURN`)
 - GitHub: pending
-- Live app: pending
+- Live app: https://genlayer-reporights-oracle.vercel.app/
 
 The project is not considered verified until a real contract call reaches
 ACCEPTED with result AGREE and then FINALIZED without an execution revert.
